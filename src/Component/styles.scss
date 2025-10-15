@@ -1,0 +1,153 @@
+.container {
+  max-width: 960px;
+  margin-right: auto;
+  margin-left: auto;
+  padding-right: 15px;
+  padding-left: 15px;
+  min-height: 95vh;
+
+  .header {
+    margin-top: -0.7rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0rem;
+    align-items: center;
+    justify-content: center;
+
+    span {
+      margin-top: -1rem;
+      padding-bottom: 1.5rem;
+    }
+  }
+
+  .search {
+    display: flex;
+    align-items: center;
+    background-color: rgb(233, 233, 233);
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 1.6rem;
+
+    .search-icon:hover {
+      transform: scale(1.2);
+    }
+
+    input {
+      border: none;
+      background: transparent;
+      resize: none;
+      width: 100%;
+      font-size: 1rem;
+    }
+
+    input:focus {
+      outline: none;
+    }
+  }
+
+  .notes-list {
+    display: grid;
+    grid-gap: 2rem;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+
+    .note {
+      background-color: #ede792;
+      border-radius: 10px;
+      padding: 0.8rem 0.8rem 0.8rem 0.8rem;
+      min-height: 170px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      white-space: pre-wrap;
+      transition: all 0.2s ease-in;
+
+      textarea {
+        border: none;
+        background: transparent;
+        resize: none;
+        font-size: 0.9rem;
+      }
+
+      textarea:focus {
+        outline: none;
+      }
+    }
+
+    .note:hover {
+      transform: scale(1.1)
+    }
+
+    .edit-icon {
+      cursor: pointer;
+      position: absolute;
+      right: 1rem;
+    }
+
+    .save-icon {
+      cursor: pointer;
+      position: absolute;
+      right: 1rem;
+    }
+
+    .note-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+
+      .delete-icon {
+        cursor: pointer;
+      }
+
+      .save {
+        background-color: rgb(235, 220, 220);
+        border: none;
+        border-radius: 15px;
+        padding: 5px 10px 5px 10px;
+        font-size: 0.9rem;
+      }
+
+      .save:hover {
+        background-color: rgb(255, 247, 247);
+        cursor: pointer;
+      }
+    }
+
+    .note.new {
+      background-color: #67d7cc;
+
+      textarea {
+        border: none;
+        background: transparent;
+        resize: none;
+        font-size: 0.9rem;
+      }
+
+      textarea:focus {
+        outline: none;
+      }
+    }
+  }
+}
+
+textarea::-webkit-scrollbar {
+  width: 6px;
+}
+
+textarea::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+textarea::-webkit-scrollbar-thumb {
+  background-color: rgba(100, 100, 100, 0.3);
+  border-radius: 10px;
+}
+
+textarea::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(100, 100, 100, 0.5);
+}
+
+/* For Firefox */
+textarea {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(100, 100, 100, 0.3) transparent;
+}
